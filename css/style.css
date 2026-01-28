@@ -1,0 +1,39 @@
+﻿#gameboard {
+    width: 320px;
+    height: 320px;
+    background-color: black;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.square {
+    height: 40px;
+    width: 40px;
+
+}
+
+.square svg {
+    height: 30px;
+    width: 30px;
+    margin: 5px;
+}
+
+.beige {
+    background-color: rgb(178, 178, 178);
+}
+
+.brown {
+    background-color: rgb(42, 42, 42);
+}
+
+/* svg's use fill */
+.black {
+    fill: black;
+}
+
+.white {
+    fill: rgb(95, 95, 95);
+}
+
+body {
+}
